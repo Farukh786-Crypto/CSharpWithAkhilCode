@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\c-code-with-akhil\\consoleprogramme\\thoery.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|solutionrelative:consoleprogramme\\thoery.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\c-code-with-akhil\\consoleprogramme\\12.2.extension method\\extensionclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|solutionrelative:consoleprogramme\\12.2.extension method\\extensionclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\c-code-with-akhil\\consoleprogramme\\25. covariance and contravariance\\contravarianceclass2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|solutionrelative:consoleprogramme\\25. covariance and contravariance\\contravarianceclass2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\c-code-with-akhil\\consoleprogramme\\24.tuples folder\\tupleclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|solutionrelative:consoleprogramme\\24.tuples folder\\tupleclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\c-code-with-akhil\\consoleprogramme\\23. delegate vs events\\2.with events\\witheventclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|solutionrelative:consoleprogramme\\23. delegate vs events\\2.with events\\witheventclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|d:\\development(imp)\\current\\impimp\\c# exercise (current)\\c-code-with-akhil\\consoleprogramme\\22. delegates folder\\1. delegates examples\\delegateclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EF6B64F-35E8-45AA-B2E6-2A659461A51B}|ConsoleProgramme\\ConsoleProgramme.csproj|solutionrelative:consoleprogramme\\22. delegates folder\\1. delegates examples\\delegateclass1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Thoery.txt",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\Thoery.txt",
+              "RelativeDocumentMoniker": "ConsoleProgramme\\Thoery.txt",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\Thoery.txt",
+              "RelativeToolTip": "ConsoleProgramme\\Thoery.txt",
+              "ViewState": "AgIAANQCAAAAAAAAAAAQwLsCAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-03T13:43:57.871Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExtensionClass.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\12.2.Extension Method\\ExtensionClass.cs",
+              "RelativeDocumentMoniker": "ConsoleProgramme\\12.2.Extension Method\\ExtensionClass.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\12.2.Extension Method\\ExtensionClass.cs",
+              "RelativeToolTip": "ConsoleProgramme\\12.2.Extension Method\\ExtensionClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T07:23:02.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContravarianceClass2.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\25. Covariance and Contravariance\\ContravarianceClass2.cs",
+              "RelativeDocumentMoniker": "ConsoleProgramme\\25. Covariance and Contravariance\\ContravarianceClass2.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\25. Covariance and Contravariance\\ContravarianceClass2.cs",
+              "RelativeToolTip": "ConsoleProgramme\\25. Covariance and Contravariance\\ContravarianceClass2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:46:43.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TupleClass1.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\24.Tuples Folder\\TupleClass1.cs",
+              "RelativeDocumentMoniker": "ConsoleProgramme\\24.Tuples Folder\\TupleClass1.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\24.Tuples Folder\\TupleClass1.cs",
+              "RelativeToolTip": "ConsoleProgramme\\24.Tuples Folder\\TupleClass1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:45:07.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "withEventClass1.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\23. Delegate vs Events\\2.with Events\\withEventClass1.cs",
+              "RelativeDocumentMoniker": "ConsoleProgramme\\23. Delegate vs Events\\2.with Events\\withEventClass1.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\23. Delegate vs Events\\2.with Events\\withEventClass1.cs",
+              "RelativeToolTip": "ConsoleProgramme\\23. Delegate vs Events\\2.with Events\\withEventClass1.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwBgAAACEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:40:08.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DelegateClass1.cs",
+              "DocumentMoniker": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\22. Delegates Folder\\1. Delegates Examples\\DelegateClass1.cs",
+              "RelativeDocumentMoniker": "ConsoleProgramme\\22. Delegates Folder\\1. Delegates Examples\\DelegateClass1.cs",
+              "ToolTip": "D:\\Development(imp)\\CURRENT\\IMPIMP\\c# Exercise (current)\\c-code-with-Akhil\\ConsoleProgramme\\22. Delegates Folder\\1. Delegates Examples\\DelegateClass1.cs",
+              "RelativeToolTip": "ConsoleProgramme\\22. Delegates Folder\\1. Delegates Examples\\DelegateClass1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:07:15.826Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
